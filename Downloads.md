@@ -1,7 +1,7 @@
 ### animation.py
 Contains pygame. Download by running 
 ```
-pik install pygame
+pip install pygame
 ```
 ### bagels.py & tic-tac-toe.py
 Contains the random module
