@@ -1,4 +1,4 @@
-### animation.py
+### animation.py & collisionDetection.py
 Contains pygame. Download by running 
 ```
 pip install pygame
