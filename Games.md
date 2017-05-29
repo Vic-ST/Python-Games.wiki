@@ -6,6 +6,8 @@ Play tic-tac-toe in python
 Play the bagels deduction game
 ### collisionDetection.py*
 Eat squares!
+### spritesAndSounds.py*
+Eat cherries and grow bigger!
 
 ###### ** Not complete
 ###### * Contains pygame(see downloads)
