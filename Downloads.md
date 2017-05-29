@@ -1,9 +1,9 @@
-### animation.py & collisionDetection.py
+### pygame
 Contains pygame. Download by running 
 ```
 pip install pygame
 ```
-### bagels.py & tic-tac-toe.py
+### random
 Contains the random module
 ```
 import random
