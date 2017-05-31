@@ -8,6 +8,8 @@ Play the bagels deduction game
 Eat squares!
 ### spritesAndSounds.py*
 Eat cherries and grow bigger!
+### dodger.py*
+Avoid the things falling.
 
 ###### ** Not complete
 ###### * Contains pygame(see downloads)
